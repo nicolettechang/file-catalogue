@@ -1,0 +1,5 @@
+python-dotenv>=0.21.0
+SQLAlchemy>=1.4
+datasette>=0.64
+
+# Add only the minimal runtime dependencies here. Keep this file small.

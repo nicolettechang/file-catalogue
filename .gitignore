@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# Logs and runtime data
+logs/
+*.log
+
+# Local data, caches, snapshots and DBs
+data/
+*.db
+*.sqlite
+*.sqlite3
+snapshots/
+
+# Env files
+.env
+config/*.env
+
+# Testing
+.pytest_cache/
